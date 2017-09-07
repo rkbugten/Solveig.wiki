@@ -1,0 +1,1 @@
+Dette er en håndbok og rapport om oppsett av webserver (generelt), men med vedlegg som spesifiserer informasjon som gjelder kun for den serveren vi har satt opp, samt tilhørende nettverk. Vi har lagt opp til at det skal være enkelt for den som skal administrere serveren senere å finne nødvendig informasjon for å foreta vedlikehold/service.
